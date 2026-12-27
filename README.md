@@ -1,4 +1,4 @@
-# Hearthcount
+# Hearthcount: census data analysis in Python
 
 Reads a town's census and turns it into facts a council could plan with.
 
