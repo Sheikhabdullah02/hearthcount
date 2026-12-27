@@ -23,6 +23,14 @@ pip install -r requirements.txt
 python hearthcount.py census.csv
 ```
 
+## Test it
+
+```bash
+python -m unittest
+```
+
+The test uses made-up people, so it does not need the census file.
+
 ## Limits
 
 - The town and its people are made up. The file is not included, so you need your own with the columns named in `hearthcount.py`.
